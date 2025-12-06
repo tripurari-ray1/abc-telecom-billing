@@ -1,0 +1,57 @@
+{
+  "app": {
+    "name": "ABC Telecom Billing System",
+    "title": "Postpaid Billing Management"
+  },
+  "common": {
+    "welcome": "Welcome",
+    "logout": "Logout",
+    "login": "Login",
+    "register": "Register",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "auth": {
+    "username": "Username",
+    "password": "Password",
+    "email": "Email",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phoneNumber": "Phone Number",
+    "confirmPassword": "Confirm Password",
+    "loginTitle": "Login to your account",
+    "registerTitle": "Create a new account",
+    "alreadyHaveAccount": "Already have an account?",
+    "noAccount": "Don't have an account?",
+    "invalidCredentials": "Invalid username or password",
+    "registrationSuccess": "Registration successful! Please login."
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "totalUsers": "Total Users",
+    "totalInvoices": "Total Invoices",
+    "totalAmount": "Total Amount",
+    "recentInvoices": "Recent Invoices"
+  },
+  "invoices": {
+    "title": "Invoices",
+    "invoiceNumber": "Invoice Number",
+    "accountNumber": "Account Number",
+    "amount": "Amount",
+    "status": "Status",
+    "dueDate": "Due Date"
+  },
+  "payments": {
+    "title": "Payments",
+    "transactionId": "Transaction ID",
+    "paymentAmount": "Payment Amount",
+    "paymentDate": "Payment Date",
+    "paymentMethod": "Payment Method",
+    "paymentStatus": "Payment Status"
+  }
+}

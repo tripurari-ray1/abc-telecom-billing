@@ -1,0 +1,58 @@
+# Git files
+.git/
+*.log
+
+# Java
+target/
+*.jar
+*.class
+.classpath
+.project
+.settings/
+*.swp
+*.swo
+
+# Maven
+.m2/
+pom.xml.tag
+pom.xml.releaseBackup
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build
+build/
+out/
+target/
+dist/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Frontend
+node_modules/
+.cache/
+dist/
+build/
+
+# Backend
+*.log
+target/
+out/

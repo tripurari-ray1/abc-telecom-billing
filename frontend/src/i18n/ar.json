@@ -1,0 +1,57 @@
+{
+  "app": {
+    "name": "نظام ABC Telecom لإدارة الفواتير",
+    "title": "إدارة الفواتير المدفوعة مقدماً"
+  },
+  "common": {
+    "welcome": "مرحبا",
+    "logout": "تسجيل الخروج",
+    "login": "تسجيل الدخول",
+    "register": "التسجيل",
+    "save": "حفظ",
+    "cancel": "الغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجح"
+  },
+  "auth": {
+    "username": "اسم المستخدم",
+    "password": "كلمة السر",
+    "email": "البريد الإلكتروني",
+    "firstName": "الاسم الأول",
+    "lastName": "الاسم الأخير",
+    "phoneNumber": "رقم الهاتف",
+    "confirmPassword": "تأكيد كلمة السر",
+    "loginTitle": "تسجيل الدخول إلى حسابك",
+    "registerTitle": "إنشاء حساب جديد",
+    "alreadyHaveAccount": "هل لديك حساب بالفعل؟",
+    "noAccount": "ليس لديك حساب؟",
+    "invalidCredentials": "اسم المستخدم أو كلمة السر غير صحيحة",
+    "registrationSuccess": "تم التسجيل بنجاح! الرجاء تسجيل الدخول."
+  },
+  "dashboard": {
+    "title": "لوحة المعلومات",
+    "totalUsers": "إجمالي المستخدمين",
+    "totalInvoices": "إجمالي الفواتير",
+    "totalAmount": "المبلغ الإجمالي",
+    "recentInvoices": "الفواتير الأخيرة"
+  },
+  "invoices": {
+    "title": "الفواتير",
+    "invoiceNumber": "رقم الفاتورة",
+    "accountNumber": "رقم الحساب",
+    "amount": "المبلغ",
+    "status": "الحالة",
+    "dueDate": "تاريخ الاستحقاق"
+  },
+  "payments": {
+    "title": "المدفوعات",
+    "transactionId": "رقم المعاملة",
+    "paymentAmount": "مبلغ الدفع",
+    "paymentDate": "تاريخ الدفع",
+    "paymentMethod": "طريقة الدفع",
+    "paymentStatus": "حالة الدفع"
+  }
+}
